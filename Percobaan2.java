@@ -9,14 +9,18 @@ public class Percobaan2 {
         System.out.print("Pangkat : "); 
         int Pangkat = sc.nextInt();
         
-        System.out.println(hitungPangkat(Bilangan, Pangkat));
+        System.out.print("Deret perhitungan : ");
+        int hasil = hitungPangkat(Bilangan, Pangkat);
+        System.out.println(" = " + hasil);
     }
 
-    static int hitungPangkat(int x, int y) {
+     static int hitungPangkat(int x, int y) {
         if (y == 0) {
-            return (1);
+            System.out.print("1");
+            return 1;
         } else {
-            return (x * hitungPangkat(x, y-1));
+            System.out.print(x + "x");
+            return x * hitungPangkat(x, y - 1);
         }
     }
 }
